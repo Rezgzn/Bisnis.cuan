@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>APAAN LU KEPO</title>
+<meta name="claude:search" content="Halaman lelucon satu layar dengan latar belakang biru dan tulisan besar tebal &quot;APAAN LU KEPO&quot;. Pengunjung hanya melihat teks itu dengan animasi goyang kecil. Mirip halaman prank atau meme.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root {
+  --bg: #1f4fff;
+  --fg: #ffffff;
+  --accent: #ffe600;
+  color-scheme: light;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #0b2bb8; --fg: #f5f7ff; --accent: #ffe600; color-scheme: dark; }
+}
+:root[data-theme="dark"] { --bg: #0b2bb8; --fg: #f5f7ff; --accent: #ffe600; color-scheme: dark; }
+html, body { height: 100%; margin: 0; }
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "Impact", "Arial Black", "Helvetica Neue", Arial, sans-serif;
+  display: flex; align-items: center; justify-content: center;
+  text-align: center; overflow: hidden;
+}
+main { padding: 24px; max-width: 100%; }
+h1 {
+  margin: 0;
+  font-size: clamp(3rem, 16vw, 9rem);
+  line-height: 1;
+  letter-spacing: .02em;
+  text-transform: uppercase;
+  text-shadow: 0 .06em 0 rgba(0,0,0,.25);
+  animation: goyang 2.4s ease-in-out infinite;
+}
+h1 span { display: block; }
+h1 .kepo { color: var(--accent); }
+p { margin: 1.2rem 0 0; font-size: clamp(1rem, 4vw, 1.5rem); opacity: .85; font-family: Arial, sans-serif; }
+@keyframes goyang {
+  0%, 100% { transform: rotate(-2deg); }
+  50% { transform: rotate(2deg); }
+}
+@media (prefers-reduced-motion: reduce) { h1 { animation: none; } }
+</style>
+</head>
+<body>
+<main>
+  <h1><span>APAAN</span><span>LU</span><span class="kepo">KEPO?</span></h1>
+  <p>Ini bukan urusan kamu 😎</p>
+</main>
+</body>
+</html>
